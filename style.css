@@ -1,0 +1,179 @@
+/* BASIC */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background:#0d1224;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+header{
+    width:100%;
+    padding:20px 50px;
+    position:fixed;
+    top:0;
+    left:0;
+    backdrop-filter:blur(10px);
+    background:rgba(255,255,255,0.05);
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+nav .logo{
+    font-size:26px;
+    font-weight:700;
+    color:#00eaff;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+}
+
+.btn{
+    padding:10px 18px;
+    background:#00eaff;
+    color:black;
+    border-radius:6px;
+    font-weight:600;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    padding:150px 50px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+.hero-text h1 span{
+    color:#00eaff;
+}
+
+.hero-text p{
+    margin:15px 0;
+    color:#cfcfcf;
+}
+
+.hero-img{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#00eaff,#7f00ff);
+    box-shadow:0 0 50px #00eaff;
+}
+
+/* ABOUT */
+.about, .skills, .projects, .contact{
+    padding:100px 50px;
+    text-align:center;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    color:#cfcfcf;
+}
+
+/* SKILLS */
+.skill-box{
+    max-width:600px;
+    margin:auto;
+    margin-top:40px;
+}
+
+.bar{
+    background:#1a2236;
+    margin:18px 0;
+    position:relative;
+    padding:14px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.bar span{
+    position:absolute;
+    left:0;
+    top:0;
+    height:100%;
+    background:#00eaff;
+    border-radius:8px;
+    z-index:-1;
+}
+
+/* PROJECTS */
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+    margin-top:40px;
+}
+
+.project{
+    background:#141a2f;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+.p-img, .p-img2, .p-img3{
+    height:150px;
+    border-radius:10px;
+    background-size:cover;
+    background-position:center;
+}
+
+.p-img{ background:url('https://images.unsplash.com/photo-1604145559206-8cefbf976204?q=80') }
+.p-img2{ background:url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80') }
+.p-img3{ background:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80') }
+
+/* CONTACT */
+form{
+    max-width:600px;
+    margin:40px auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+form input, form textarea{
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    background:#1a2236;
+    color:white;
+}
+
+/* FOOTER */
+footer{
+    padding:20px;
+    background:#070b16;
+    text-align:center;
+    margin-top:50px;
+}
